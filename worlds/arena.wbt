@@ -2,17 +2,37 @@
 
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/BrushedAluminium.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
 
 WorldInfo {
 }
 Viewpoint {
-  orientation 0.25783357659158435 0.07018856790119422 0.9636365558227702 1.946938420684802
-  position 4.866998515394188 -3.2778013880930175 0.49314869087451413
+  orientation -0.2974953550981618 -0.03589699220187123 0.9540481746986771 2.8421666020699994
+  position 1.4185559534950403 -0.5472990098198609 1.0169650737633291
 }
 RectangleArena {
-  translation 4.52 0 2.7755575615628914e-17
   wallAppearance BrushedAluminium {
     colorOverride 0.776471 0.27451 0
     IBLStrength 25
   }
+}
+Background {
+  skyColor [
+    0.15 0.45 1
+  ]
+}
+E-puck {
+  hidden position_0_0 64.15360884958335
+  hidden position_0_1 76.71323971789064
+  hidden linearVelocity_0 -0.01631197115885314 -0.05368830467680217 -3.1993881085207895e-08
+  hidden angularVelocity_0 0.0008047551600042233 -0.0002468447797004125 0.09538485875398305
+  hidden rotation_1 0 1 0 1.3217557777874849
+  hidden linearVelocity_1 -0.015592014149843816 -0.05131943747784288 -4.243018869507149e-09
+  hidden angularVelocity_1 2.5548574020688357 -0.7761495023760446 0.09712281620025431
+  hidden rotation_2 0 1 0 1.315016031735606
+  hidden linearVelocity_2 -0.017034291617244547 -0.056065282342599165 4.3543875172680396e-09
+  hidden angularVelocity_2 2.814407930821101 -0.8551281088612764 0.09739802737328546
+  translation -0.07779080270637065 0.06791092577631715 -6.432172965895218e-05
+  rotation -0.00015747732945086462 -2.8825072807371168e-05 0.9999999871850028 -1.8639335924909304
+  controller "main_controller"
 }

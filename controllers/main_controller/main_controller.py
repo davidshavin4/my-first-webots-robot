@@ -22,6 +22,4 @@ right_motor.setVelocity(3.0)
 # 6. The Main Control Loop
 # This runs continuously until the simulation stops
 while robot.step(timestep) != -1:
-    # Right now, the robot just drives straight.
-    # In the future, you would read sensors here and change velocity dynamically!
-    pass
+    print("Hello from the Python brain!")

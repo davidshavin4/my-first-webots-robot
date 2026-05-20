@@ -1,0 +1,18 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/BrushedAluminium.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.25783357659158435 0.07018856790119422 0.9636365558227702 1.946938420684802
+  position 4.866998515394188 -3.2778013880930175 0.49314869087451413
+}
+RectangleArena {
+  translation 4.52 0 2.7755575615628914e-17
+  wallAppearance BrushedAluminium {
+    colorOverride 0.776471 0.27451 0
+    IBLStrength 25
+  }
+}
